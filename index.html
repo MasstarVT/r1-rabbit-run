@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=240, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0d1c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Rabbit Run</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0d1c'/%3E%3Ccircle cx='16' cy='19' r='7' fill='%23fffaf3'/%3E%3Cellipse cx='12' cy='10' rx='2.5' ry='7' fill='%23fffaf3'/%3E%3Cellipse cx='20' cy='10' rx='2.5' ry='7' fill='%23fffaf3'/%3E%3Ccircle cx='14' cy='18' r='1.3' fill='%230a0d1c'/%3E%3Ccircle cx='19' cy='18' r='1.3' fill='%230a0d1c'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="fit">
+    <div id="stage">
+      <canvas id="game" width="240" height="282" aria-label="Rabbit Run endless runner game"></canvas>
+
+      <div id="menu" class="screen">
+        <div class="menu-top">
+          <div class="best-chip">best <span id="menu-best">0</span></div>
+          <h1 class="title">rabbit<br><span>run</span></h1>
+          <button id="btn-start" class="btn" type="button">tap to run</button>
+        </div>
+        <div class="hint">swipe or use arrow keys</div>
+      </div>
+
+      <div id="over" class="screen hidden">
+        <div class="over-panel">
+          <div id="over-kicker" class="kicker">caught!</div>
+          <div class="score-row"><span id="over-score" class="score">0</span><span class="unit">pts</span></div>
+          <div class="over-meta">best <b id="over-best">0</b><span class="dot">·</span><b id="over-carrots">0</b> <span id="over-carrot-word">carrots</span></div>
+          <button id="btn-again" class="btn" type="button">run again</button>
+        </div>
+        <div class="hint">tap or press space to retry</div>
+      </div>
+    </div>
+  </div>
+  <p id="desktop-hint">desktop test: arrow keys or wasd · swipes work too</p>
+
+  <script src="engine.js"></script>
+  <script src="art.js"></script>
+  <script src="audio.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
